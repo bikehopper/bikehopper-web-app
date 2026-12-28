@@ -4,7 +4,7 @@ import { join } from 'path';
 import { lineString, point } from '@turf/helpers';
 import { getRoutes, getStops, type Route, type Stop } from 'gtfs';
 
-//@ts-ignore
+//@ts-expect-error
 import runTippecanoe  from '@bikehopper/node-tippecanoe';
 import type { RouteLinestringLookup } from '../../src/lib/types.js';
 import type { GTFSLookUptables } from './generate-route-line-clipping-lookup-tables.js';
