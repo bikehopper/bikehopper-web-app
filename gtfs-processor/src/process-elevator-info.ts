@@ -176,7 +176,7 @@ function levenshtein(s1: string, s2: string): number {
   // referencing the previous row.
   let prevRow: number[] = Array(s2.length + 1);
   for (let n = 1; n <= s1.length; n++) {
-    let _tmp = prevRow;
+    const _tmp = prevRow;
     prevRow = row;
     row = _tmp; // Reuse to avoid allocations (no values are reused).
 

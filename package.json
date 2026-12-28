@@ -56,7 +56,8 @@
     "globals": "^16.4.0",
     "jiti": "^2.6.1",
     "nodemon": "^3.1.0",
-    "typescript": "^5.9.3"
+    "typescript": "^5.9.3",
+    "typescript-eslint": "^8.77.0"
   },
   "allowScripts": {
     "better-sqlite3@13.2.0": true,
